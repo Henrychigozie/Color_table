@@ -1,0 +1,295 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+h1{
+  font-size: 4rem;
+  text-decoration: underline red;
+  text-align: center;
+}
+
+.cover{
+  margin: 40px auto;
+  width: 70%;
+  color: white;
+  font-weight: bolder;
+ 
+}
+
+
+/* First Part */
+.first{
+ display: flex;
+ /* margin-left: 30px; */
+}
+
+.blue1{
+  width: 30px;
+  height: 20px;
+  border: 2px solid black;
+  border-bottom: none;
+  border-right: 2px solid brown;
+  
+}
+
+.blue11{
+  width: 30px;
+  height: 20px;
+  border: 2px solid black;
+  border-bottom: none;
+  border-right: 2px solid black;
+  background-color: black;
+}
+
+.blue12,.blue13{
+  width: 30px;
+  height: 20px;
+  border: 2px solid black;
+  border-bottom: none;
+  border-right: 2px solid black;
+  background-color: blue;
+  border-left: none;
+  border-top: 2px solid blue;
+}
+
+
+.box{
+  width: 200px;
+  height: 20px;
+  border: 2px solid blue;
+}
+
+.blue2{
+  border-bottom: none;
+  border-top:2px solid brown;
+ border-left: none;
+ border-right: none;
+ background-color: brown;
+ width: 199px;
+}
+
+.blue5{
+   width: 230px;
+  height: 20px;
+  border: 2px solid blue;
+}
+
+.blue3, .blue4, .blue5{
+  background-color: blue;
+  display: flex;
+  justify-content: center;
+}
+
+/* Second part */
+.second{
+  display: flex;
+}
+
+.box1{
+  width: 200px;
+  height: 100px;
+  border: 2px solid brown;
+   display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.brown1{
+  border-top: none;
+   border-left: none;
+   border-right: none;
+   background-color: brown;
+}
+
+.brown2, .brown3, .brown4{
+  border-top: none;
+   border-left: none;
+   border-right: none;
+   background-color: brown;
+}
+
+.empty1{
+ width: 30px;
+  height: 100px;
+  border:2px solid black ;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-top: none;
+  border-right: 2px solid brown;
+}
+
+
+.bla{
+  width: 30px;
+  height: 100px;
+  border:2px solid black ;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+   border-top: none;
+   background-color: black;
+}
+
+.bla p{
+  transform: rotate(90deg);
+}
+
+/* Third Part */
+.third{
+    display: flex;
+}
+
+.box2{
+  width:237.5px;
+  height: 100px;
+  border: 2px solid black;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.red1,.red2{
+  background-color: red;
+}
+
+.green1,.green2{
+  background-color: green;
+}
+
+/* Fourth part */
+
+.fourth{
+    display: flex;
+}
+
+.box3{
+  width:237.5px;
+  height: 100px;
+  border: 2px solid black;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.red3,.red4{
+  background-color: red;
+}
+
+.green3,.green4{
+  background-color: green;
+}
+
+/* Fifth part */
+
+.fifth{
+display: flex;
+}
+
+.box4{
+  width: 95px;
+  height: 100px;
+  border: 2px solid black;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.orange1{
+  width: 280px;
+  background-color: orange;
+}
+
+.blue6{
+  width:240px ;
+  background-color: blue;
+}
+
+.choco1{
+  background-color: chocolate;
+}
+
+.purple1{
+width:240px;
+background-color: purple;
+}
+
+/* Sixth part */
+
+.sixth{
+  display: flex;
+}
+
+.box5{
+  width: 215px;
+  height: 100px;
+  border: 2px solid black;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.gold1{
+  width: 90px;
+  background-color: gold;
+}
+
+.black7{
+  background-color: black;
+}
+
+.white1{
+  color: black;
+}
+
+.red5{
+  background-color: red;
+}
+
+.wheat1{
+  background-color: wheat;
+}
+
+/* Seventh Part */
+
+.seventh{
+  display: flex;
+}
+
+.box6{
+  width: 158.4px;
+  height: 100px;
+  border: 2px solid black;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.white2{
+  color: black;
+}
+
+.black8{
+  background-color: black;
+}
+
+.white3{
+  color: black;
+}
+
+.green5{
+  background-color: green;
+}
+
+.purple2{
+  background-color: purple;
+}
+
+.blue7{
+  background-color: blue;
+}
+
+
